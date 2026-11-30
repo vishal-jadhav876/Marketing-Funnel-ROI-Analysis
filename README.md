@@ -144,7 +144,7 @@ Python is used to prepare the raw CSV data before database analysis.
 
 ### Python Execution Output
 
-![Python Program Code](Python/Python_Program_Code.png)
+![Python Program Code](Python/Python_Excution_Output.png)
 
 ### Python Execution Output
 
