@@ -142,7 +142,7 @@ Python is used to prepare the raw CSV data before database analysis.
 14. Review missing values and final dataset dimensions.
 15. Export the cleaned data to a CSV file.
 
-### Python Code Screenshot
+### Python Execution Output
 
 ![Python Program Code](Python/Python_Program_Code.png)
 
